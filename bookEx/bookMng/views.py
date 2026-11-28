@@ -71,6 +71,7 @@ def postbook(request):
 
 
 def displaybooks(request):
+    query = request.GET.get("q", "").strip()
     selected_filter = request.GET.get("filter", "all")
 
     if selected_filter not in ("all", "favorites"):
@@ -90,6 +91,9 @@ def displaybooks(request):
     elif selected_filter == "favorites":
         books = books.none()
 
+    if query:
+        books = books.filter(name__icontains=query)
+
     for book in books:
         if book.picture:
             book.pic_path = book.picture.url[14:]
@@ -103,6 +107,7 @@ def displaybooks(request):
             "favorite_ids": favorite_ids,
             "selected_filter": selected_filter,
             "is_signed_in": request.user.is_authenticated,
+            "query": query,
         },
     )
 
