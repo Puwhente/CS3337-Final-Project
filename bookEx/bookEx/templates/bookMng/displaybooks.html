@@ -113,7 +113,15 @@
                             {{ book.name }}
                         </a>
                     </td>
-                    <td>{{ book.price }}</td>
+                    <td>
+                        {{ book.price }}
+                        {% if user.is_authenticated %}
+                            <form method="post" action="{% url 'cart_add' book.id %}">
+                                {% csrf_token %}
+                                <button type="submit">Add to Cart</button>
+                            </form>
+                        {% endif %}
+                    </td>
                     <td>{{ book.username }}</td>
                     <td>{{ book.publishdate }}</td>
                     <td>
