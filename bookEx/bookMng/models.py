@@ -158,3 +158,35 @@ class BookComment(models.Model):
 
     def __str__(self) -> str:
         return f"Comment by {self.author} on {self.book.name}"
+
+class BookRating(models.Model):
+    book = models.ForeignKey(
+        Book,
+        on_delete=models.CASCADE,
+        related_name="ratings"
+    )
+
+    user = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE
+    )
+
+    rating = models.PositiveSmallIntegerField()
+
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["book", "user"],
+                name="unique_user_book_rating"
+            ),
+            models.CheckConstraint(
+                condition=models.Q(rating__gte=1, rating__lte=5),
+                name="rating_between_1_and_5"
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.user} rated {self.book.name}: {self.rating}/5"
