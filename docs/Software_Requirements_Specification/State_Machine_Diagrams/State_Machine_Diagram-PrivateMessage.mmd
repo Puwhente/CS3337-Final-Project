@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> Unread : Message created
+
+    Unread : is_read = false
+    Unread : read_at is empty
+
+    Unread --> Read : Recipient reads message
+
+    Read : is_read = true
+    Read : read_at is recorded

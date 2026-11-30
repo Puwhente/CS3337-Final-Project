@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Empty
+
+    Empty --> HasBooks : Add first book
+
+    HasBooks --> HasBooks : Add or remove book
+    HasBooks --> Empty : Remove last book
