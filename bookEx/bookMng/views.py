@@ -419,6 +419,23 @@ def add_book_comment(request, book_id):
         },
         status=400,
     )
+
+@login_required
+@require_POST
+def delete_book_comment(request, comment_id):
+    comment = get_object_or_404(
+        BookComment,
+        pk=comment_id,
+        author=request.user,
+    )
+    book_id = comment.book_id
+    comment.delete()
+    messages.success(request, "Your comment was deleted.")
+
+    return redirect(
+        str(reverse_lazy("displaybooks")) + f"#comments-{book_id}"
+    )
+
 @login_required
 @require_GET
 def cart_detail(request):

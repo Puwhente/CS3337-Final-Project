@@ -33,16 +33,13 @@
         <!-- Left Menu -->
         <nav class="sidebar">
             <ul>
-                {% block sidenav %}
-                    <li><a href="/">Home</a></li>
-                    <li><a href="{% url 'aboutus' %}">About Us</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                {% endblock sidenav %}
-                <li><a href="{% url 'cart_detail' %}">Shopping Cart</a></li>
+                {% for item in navigation_items %}
+                    <li>
+                        <a href="{{ item.link }}">{{ item.item }}</a>
+                    </li>
+                {% endfor %}
             </ul>
         </nav>
-
         <!-- Right Main Content -->
         <main class="content">
         {% for message in messages %}
