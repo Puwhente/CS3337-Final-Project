@@ -7,6 +7,10 @@ from django.utils import timezone
 class MainMenu(models.Model):
     item = models.CharField(max_length=300, unique=True)
     link = models.CharField(max_length=300, unique=True)
+    display_order = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ['display_order', 'id']
 
     def __str__(self):
         return self.item
