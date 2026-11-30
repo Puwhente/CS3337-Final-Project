@@ -1,0 +1,70 @@
+erDiagram
+    User ||--o{ Book : posts
+    User ||--o{ BookComment : writes
+    User ||--o{ Favorites : creates
+    User ||--o{ MessageThread : user1
+    User ||--o{ MessageThread : user2
+    User ||--o{ PrivateMessage : sends
+    User ||--o{ PrivateMessage : receives
+    User {
+        int id PK
+        string username
+        string password
+        string first_name
+        string last_name
+        string email
+        boolean is_active
+        boolean is_staff
+        boolean is_superuser
+        datetime date_joined
+        datetime last_login
+    }
+    Book ||--o{ BookComment : receives
+    Book ||--o{ Favorites : appears_in
+    Book {
+        int id PK
+        int username_id FK
+        string name
+        string web
+        string picture
+        string pic_path
+        decimal price
+        date publish_date
+    }
+    BookComment {
+        int id PK
+        int book_id FK
+        int author_id FK
+        string body
+        datetime created_at
+    }
+    Favorites {
+        int id PK
+        int book_id FK
+        int user_id FK
+    }
+    MessageThread ||--o{ PrivateMessage : contains
+    MessageThread {
+        int id PK
+        int user1_id FK
+        int user2_id FK
+        datetime created_at
+        datetime updated_at
+    }
+    PrivateMessage {
+        int id PK
+        int thread_id FK
+        int sender_id FK
+        int recipient_id FK
+        string body
+        boolean is_read
+        datetime created_at
+        datetime read_at
+    }
+
+    MainMenu {
+        int id PK
+        string item
+        string link
+        int display_order
+    }

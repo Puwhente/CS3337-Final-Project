@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Created : User posts comment
+
+    Created --> Displayed : Comment is saved
+
+    Displayed --> Deleted : Comment is deleted
+
+    Deleted --> [*]
