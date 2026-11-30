@@ -18,6 +18,10 @@ urlpatterns = [
         views.book_detail,
         name="book_detail",
     ),
+    path("rate_book/<int:book_id>/",
+         views.rate_book,
+         name="rate_book",
+    ),
     path(
         "book_delete/<int:book_id>/",
         views.book_delete,
@@ -49,4 +53,5 @@ urlpatterns = [
     path('cart/', views.cart_detail, name='cart_detail'),
     path('cart/add/<int:book_id>/', views.cart_add, name='cart_add'),
     path('cart/remove/<int:book_id>/', views.cart_remove, name='cart_remove'),
+
 ]

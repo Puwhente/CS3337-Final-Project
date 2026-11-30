@@ -5,6 +5,7 @@ from django.contrib import messages
 from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.db.models import Q
+from django.db import models
 from django.http import (
     Http404,
     HttpRequest,
@@ -19,7 +20,7 @@ from django.views.decorators.http import (
 )
 
 from .forms import BookForm
-from .models import MainMenu, Book, MessageThread, PrivateMessage
+from .models import MainMenu, Book, MessageThread, PrivateMessage, BookRating
 from .forms import BookCommentForm
 from .models import BookComment
 from decimal import Decimal
@@ -152,12 +153,20 @@ def book_detail(request, book_id):
     book = Book.objects.get(id=book_id)
     book.pic_path = book.picture.url[14:]
 
+    average_rating = book.ratings.aggregate(
+        models.Avg("rating")
+    )["rating__avg"]
+
+    rating_count = book.ratings.count()
+
     return render(
         request,
         "bookMng/book_detail.html",
         {
             "item_list": MainMenu.objects.all(),
             "book": book,
+            "average_rating": average_rating,
+            "rating_count": rating_count,
         },
     )
 
@@ -429,7 +438,6 @@ def cart_detail(request):
         "total": total,
     })
 
-
 @login_required
 @require_POST
 def cart_add(request, book_id):
@@ -456,3 +464,31 @@ def cart_remove(request, book_id):
     ]
 
     return redirect("cart_detail")
+
+
+@login_required
+@require_POST
+def rate_book(request, book_id):
+    book = get_object_or_404(Book, pk=book_id)
+
+    rating_value = request.POST.get("rating")
+
+    try:
+        rating_value = int(rating_value)
+    except (TypeError, ValueError):
+        messages.error(request, "Please select a valid rating.")
+        return redirect("book_detail", book_id=book.id)
+
+    if rating_value < 1 or rating_value > 5:
+        messages.error(request, "Rating must be between 1 and 5.")
+        return redirect("book_detail", book_id=book.id)
+
+    BookRating.objects.update_or_create(
+        book=book,
+        user=request.user,
+        defaults={"rating": rating_value}
+    )
+
+    messages.success(request, "Your rating was submitted.")
+
+    return redirect("book_detail", book_id=book.id)
