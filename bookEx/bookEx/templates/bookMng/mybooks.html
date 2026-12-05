@@ -38,12 +38,7 @@
                               onsubmit="return confirm('Delete this book?');">
                             {% csrf_token %}
 
-                            <button type="submit"
-                                    style="background: none; border: none; cursor: pointer;">
-                                <img src="{% static 'delete_button.jpg' %}"
-                                     width="100"
-                                     alt="Delete {{ book.name }}">
-                            </button>
+                            <button type="submit">Delete</button>
                         </form>
                     </td>
                 </tr>

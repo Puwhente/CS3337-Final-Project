@@ -2,49 +2,6 @@
 {% load static %}
 
 {% block content %}
-<style>
-    .book-controls {
-        margin-bottom: 16px;
-    }
-
-    #book-filter {
-        margin: 0 8px;
-        padding: 8px 12px;
-        border: 1px solid #aaa;
-        border-radius: 5px;
-        background: white;
-        color: #222;
-    }
-
-    .professional-table .favorite-form {
-        margin: 0;
-        padding: 0;
-    }
-
-    .professional-table .favorite-button {
-        background: transparent;
-        border: 0;
-        color: #666;
-        cursor: pointer;
-        font-size: 28px;
-        line-height: 1;
-        padding: 8px;
-    }
-
-    .professional-table .favorite-button[aria-pressed="true"] {
-        color: #d6284b;
-    }
-
-    .favorite-button:focus-visible {
-        outline: 2px solid #2457a7;
-        outline-offset: 2px;
-    }
-
-    .book-comments summary {
-        cursor: pointer;
-        font-weight: bold;
-    }
-</style>
 
 <div class="table-container">
     <form method="get"
@@ -65,7 +22,7 @@
             </option>
         </select>
 
-        <input type="text"
+        <input aria-label="Search by book title" type="text"
                name="q"
                value="{{ query }}"
                placeholder="Search by book title">
