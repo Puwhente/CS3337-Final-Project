@@ -144,6 +144,36 @@ button:hover, input[type="submit"]:hover, .btn-primary:hover, .btn-secondary:hov
     color: #795538;
 }
 
+/* Star rating */
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    margin-right: 8px;
+    font-size: 30px;
+    color: #c9bba2;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+/* Highlight stars when hovering */
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #e5a823;
+}
+
+/* Keep selected stars highlighted */
+.star-rating input:checked ~ label {
+    color: #e5a823;
+}
 /* Give the page a little space on phones */
 @media (max-width: 650px) {
     .content {
