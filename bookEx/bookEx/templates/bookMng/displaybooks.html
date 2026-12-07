@@ -1,64 +1,12 @@
 {% extends "base.html" %}
 {% load static %}
 
-{% block sidenav %}
-    {% for item in item_list %}
-        <li>
-            <a href="{{ item.link }}">{{ item.item }}</a>
-        </li>
-    {% endfor %}
-{% endblock sidenav %}
-
 {% block content %}
-<style>
-    .book-controls {
-        margin-bottom: 16px;
-    }
-
-    #book-filter {
-        margin: 0 8px;
-        padding: 8px 12px;
-        border: 1px solid #aaa;
-        border-radius: 5px;
-        background: white;
-        color: #222;
-    }
-
-    .professional-table .favorite-form {
-        margin: 0;
-        padding: 0;
-    }
-
-    .professional-table .favorite-button {
-        background: transparent;
-        border: 0;
-        color: #666;
-        cursor: pointer;
-        font-size: 28px;
-        line-height: 1;
-        padding: 8px;
-    }
-
-    .professional-table .favorite-button[aria-pressed="true"] {
-        color: #d6284b;
-    }
-
-    .favorite-button:focus-visible {
-        outline: 2px solid #2457a7;
-        outline-offset: 2px;
-    }
-
-    .book-comments summary {
-        cursor: pointer;
-        font-weight: bold;
-    }
-</style>
 
 <div class="table-container">
     <form method="get"
           action="{% url 'displaybooks' %}"
           class="book-controls">
-
         <label for="book-filter">Show:</label>
 
         <select name="filter"
@@ -68,14 +16,13 @@
                     {% if selected_filter == 'all' %}selected{% endif %}>
                 All Books
             </option>
-
             <option value="favorites"
                     {% if selected_filter == 'favorites' %}selected{% endif %}>
                 Favorite Books
             </option>
         </select>
 
-        <input type="text"
+        <input aria-label="Search by book title" type="text"
                name="q"
                value="{{ query }}"
                placeholder="Search by book title">
@@ -115,8 +62,10 @@
                     </td>
                     <td>
                         {{ book.price }}
+
                         {% if user.is_authenticated %}
-                            <form method="post" action="{% url 'cart_add' book.id %}">
+                            <form method="post"
+                                  action="{% url 'cart_add' book.id %}">
                                 {% csrf_token %}
                                 <button type="submit">Add to Cart</button>
                             </form>
@@ -177,9 +126,20 @@
                                             {{ comment.created_at|date:"M j, Y, g:i a" }}
                                         </time>
                                     </p>
+
                                     <div class="comment-body">
                                         {{ comment.body|linebreaksbr }}
                                     </div>
+
+                                    {% if user.is_authenticated and comment.author_id == user.id %}
+                                        <form method="post"
+                                              action="{% url 'delete_book_comment' comment.id %}"
+                                              class="comment-form"
+                                              onsubmit="return confirm('Delete your comment?');">
+                                            {% csrf_token %}
+                                            <button type="submit">Delete Comment</button>
+                                        </form>
+                                    {% endif %}
                                 </article>
                             {% empty %}
                                 <p class="no-comments">
@@ -222,7 +182,6 @@
                         </details>
                     </td>
                 </tr>
-
             {% empty %}
                 <tr>
                     <td colspan="5">

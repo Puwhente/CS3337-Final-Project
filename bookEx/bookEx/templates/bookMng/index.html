@@ -1,14 +1,19 @@
 {% extends "base.html" %}
-{% load static %}
-
-{% block sidenav %}
-   {% for item in item_list %}
-      <li>
-        <a href="{{ item.link }}">  {{ item.item }} </a>
-      </li>
-   {% endfor %}
-{% endblock sidenav %}
 
 {% block content %}
-   <h1>Welcome to Book Exchange System</h1>
-{% endblock content %}
+    <h1>Welcome to the Book Exchange</h1>
+    <p>Find your next book or share one you have already read.</p>
+
+    <div class="welcome-box">
+        <h2>Our Online Library</h2>
+        <p>Browse books from other readers, save your favorites, and send messages about books you like.</p>
+        <a href="{% url 'displaybooks' %}">Browse Books</a>
+    </div>
+
+    <h2>How it works</h2>
+    <ol>
+        <li>Register or log in.</li>
+        <li>Browse the books or post your own.</li>
+        <li>Contact another reader to learn more about a book.</li>
+    </ol>
+{% endblock %}

@@ -1,117 +1,147 @@
-/* Reset some default browser styles */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* Page layout */
+/* Basic page colors and text */
 body {
+    margin: 0;
+    background-color: #f5f0e4;
+    color: #333333;
     font-family: Arial, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+    line-height: 1.6;
 }
 
-/* Banner */
+h1, h2 {
+    color: #304b38;
+    font-family: Georgia, serif;
+}
+
+a {
+    color: #304b38;
+}
+
+a:hover {
+    color: #795538;
+}
+
+/* Header and navigation */
 .banner {
-    background-color: #2c3e50;
-    color: white;
     padding: 20px;
+    background-color: #304b38;
+    color: white;
     text-align: center;
 }
 
-/* Main container (sidebar + content) */
-.container {
-    flex: 1;
-    display: flex;
+.banner h1, .banner a {
+    color: white;
 }
 
-/* Sidebar */
-.sidebar {
-    width: 200px;
-    background-color: #ecf0f1;
-    padding: 20px;
+.banner h1, .banner p {
+    margin: 5px 0;
 }
 
-.sidebar ul {
-    list-style: none;
+nav {
+    padding: 12px;
+    background-color: #dfd2b9;
+    text-align: center;
 }
 
-.sidebar li {
-    margin-bottom: 15px;
-}
-
-.sidebar a {
-    text-decoration: none;
-    color: #2c3e50;
+nav a {
+    display: inline-block;
+    margin: 5px 12px;
     font-weight: bold;
 }
 
-.sidebar a:hover {
-    text-decoration: underline;
-}
-
-/* Main content */
+/* Main page area */
 .content {
-    flex: 1;
-    padding: 20px;
-    background-color: #ffffff;
+    max-width: 1000px;
+    min-height: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #fffdf7;
+    border: 1px solid #c9bba2;
+    overflow-x: auto;
 }
 
-/* Footer */
-.footer {
-    background-color: #2c3e50;
+.welcome-box, .about-container section {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #eee5d3;
+    border-left: 5px solid #795538;
+}
+
+footer {
+    padding: 15px;
+    background-color: #304b38;
     color: white;
     text-align: center;
-    padding: 10px;
 }
 
+/* Form fields and buttons */
+input, select, textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid #a99b84;
+    font: inherit;
+}
 
-/* About Us Page */
-.about-container {
-    max-width: 900px;
+textarea {
     width: 100%;
-    margin: 30px auto;
-    padding: 20px 35px;
 }
 
-.about-container h1 {
-    color: #2c3e50;
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 35px;
-    padding-bottom: 15px;
-    border-bottom: 3px solid #ecf0f1;
+button, input[type="submit"], .btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #304b38;
+    color: white;
+    border: 1px solid #304b38;
+    cursor: pointer;
+    font: inherit;
+    text-decoration: none;
 }
 
-.about-container section {
-    margin-bottom: 30px;
-    padding: 20px;
-    background-color: #f8f9fa;
-    border-left: 4px solid #2c3e50;
-    border-radius: 5px;
+button:hover, input[type="submit"]:hover, .btn-primary:hover, .btn-secondary:hover {
+    background-color: #48634b;
 }
 
-.about-container h2 {
-    color: #2c3e50;
-    font-size: 22px;
-    margin-bottom: 12px;
+.notice {
+    padding: 12px;
+    background-color: #e3eadb;
+    border: 1px solid #aab99d;
 }
 
-.about-container p,
-.about-container li {
-    color: #444;
-    font-size: 16px;
-    line-height: 1.7;
+.errorlist, .error, .comment-errors {
+    color: #943b32;
 }
 
-.about-container ul {
-    padding-left: 25px;
+/* Book search, favorites, and ratings */
+.book-controls {
+    margin-bottom: 20px;
 }
 
-.about-container li {
-    margin-bottom: 8px;
+.book-controls input, .book-controls select, .book-controls button {
+    margin: 5px;
+}
+
+.favorite-button {
+    background-color: transparent;
+    color: #795538;
+    border: none;
+    font-size: 28px;
+}
+
+.favorite-button[aria-pressed="true"] {
+    color: #943b32;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.star-rating label {
+    margin-right: 8px;
+    font-size: 24px;
+    color: #795538;
 }
 
 /* Star rating */
@@ -143,4 +173,19 @@ body {
 /* Keep selected stars highlighted */
 .star-rating input:checked ~ label {
     color: #e5a823;
+}
+/* Give the page a little space on phones */
+@media (max-width: 650px) {
+    .content {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 5px 8px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
 }

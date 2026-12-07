@@ -1,0 +1,161 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="bookexchange-requirements-usecase" name="Requirements UML Use Case">
+    <mxGraphModel dx="2777" dy="1768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1640" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diagram_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=23;fontStyle=1;fontColor=#183153;" value="&lt;b&gt;SOFTWARE REQUIREMENTS — UML USE CASE DIAGRAM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="1150" x="390" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="system_boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=light-dark(#334155,#4D4D4D);strokeWidth=2;fontFamily=Arial;fontSize=18;fontStyle=1;verticalAlign=top;align=left;spacingLeft=18;spacingTop=14;" value="Book Exchange System" vertex="1">
+          <mxGeometry height="1080" width="1090" x="460" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_home" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="View Home Page" vertex="1">
+          <mxGeometry height="82" width="230" x="790" y="426.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_browse" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Browse Book Listings" vertex="1">
+          <mxGeometry height="82" width="230" x="790" y="521.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_search" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Search by Book Name" vertex="1">
+          <mxGeometry height="82" width="230" x="790" y="616.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_details" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="View Book Details" vertex="1">
+          <mxGeometry height="82" width="230" x="790" y="711.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_about" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="View About Us Page" vertex="1">
+          <mxGeometry height="82" width="230" x="790" y="806.5" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_register" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Register an Account" vertex="1">
+          <mxGeometry height="82" width="230" x="560" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_login" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Log In" vertex="1">
+          <mxGeometry height="82" width="230" x="560" y="1025" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_logout" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Log Out" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_listings" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Manage Own Book Listings&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(create, view, delete)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_favorites" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Manage Favorites&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(add, remove, filter)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_comments" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Manage Comments&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(post; delete own)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="1005" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_rating" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Rate a Book&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(1–5 stars)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_messaging" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Use Private Messaging&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(send, read, mark as read)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cart" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Manage Shopping Cart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(view, add, remove)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="270" x="1160" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_admin" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#eaf2ff;strokeColor=#4267a9;strokeWidth=1.6;fontFamily=Arial;fontSize=14;fontColor=#183153;align=center;verticalAlign=middle;spacing=8;" value="Manage Records in Admin Site&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;(books, menu items, message threads, private messages)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="420" x="1070" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_visitor" parent="1" style="shape=umlActor;verticalLabelPosition=top;verticalAlign=bottom;html=1;outlineConnect=0;strokeColor=#334155;strokeWidth=2;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1f2937;labelPosition=center;align=center;labelPerimeter=1;" value="Site Visitor" vertex="1">
+          <mxGeometry height="118" width="90" x="260" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_guest" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#334155;strokeWidth=2;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1f2937;" value="Guest" vertex="1">
+          <mxGeometry height="118" width="90" x="345" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_member" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#334155;strokeWidth=2;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1f2937;" value="Registered User" vertex="1">
+          <mxGeometry height="118" width="110" x="250" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#334155;strokeWidth=2;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#1f2937;" value="Administrator" vertex="1">
+          <mxGeometry height="118" width="110" x="1560" y="528.5" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_visitor_home" edge="1" parent="1" source="actor_visitor" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_home" value="">
+          <mxGeometry relative="1" x="-0.0007" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_visitor_browse" edge="1" parent="1" source="actor_visitor" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_browse" value="">
+          <mxGeometry relative="1" x="-0.0003" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_visitor_search" edge="1" parent="1" source="actor_visitor" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_search" value="">
+          <mxGeometry relative="1" x="0.0004" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_visitor_details" edge="1" parent="1" source="actor_visitor" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_details" value="">
+          <mxGeometry relative="1" x="0.0009" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_visitor_about" edge="1" parent="1" source="actor_visitor" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_about" value="">
+          <mxGeometry relative="1" x="0.0005" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_guest_register" edge="1" parent="1" source="actor_guest" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_register" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_guest_login" edge="1" parent="1" source="actor_guest" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_login" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_member_logout" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_logout" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assoc_member_listings" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_listings" value="">
+          <mxGeometry relative="1" x="0.0041" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assoc_member_favorites" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_favorites" value="">
+          <mxGeometry relative="1" x="0.0567" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="1091" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assoc_member_comments" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_comments" value="">
+          <mxGeometry relative="1" x="0.0033" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assoc_member_rating" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_rating" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_member_messaging" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_messaging" value="">
+          <mxGeometry relative="1" x="0.001" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_member_cart" edge="1" parent="1" source="actor_member" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;followTerminals=1;" target="uc_cart" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_admin_records" edge="1" parent="1" source="actor_admin" style="edgeStyle=none;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#64748b;strokeWidth=1.35;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="uc_admin" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_guest_visitor" edge="1" parent="1" source="actor_guest" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#334155;strokeWidth=1.6;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="actor_visitor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_member_visitor" edge="1" parent="1" source="actor_member" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#334155;strokeWidth=1.6;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="actor_visitor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-3" edge="1" parent="1" source="system_boundary" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="system_boundary">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-4" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#1e293b;" value="&lt;b&gt;Registered User Features&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="240" x="1100" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-5" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=11;fontColor=#64748b;" value="Manage listings, favorites, feedback, messages, and cart items." vertex="1">
+          <mxGeometry height="20" width="320" x="1100" y="714" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#1e293b;" value="&lt;b&gt;Account Access&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="150" x="540" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-7" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=11;fontColor=#64748b;" value="Create an account and sign in or out." vertex="1">
+          <mxGeometry height="20" width="190" x="540" y="894" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-8" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#1e293b;" value="&lt;b&gt;Public Browsing&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="150" x="740" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="XdyILOAK59b6o_mHo9lP-9" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontSize=11;fontColor=#64748b;" value="Discover book listings and view public site information." vertex="1">
+          <mxGeometry height="20" width="280" x="740" y="394" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
